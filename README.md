@@ -1,7 +1,7 @@
 # php-fileserver
 <p>PHP file management system with directory listing.</p>
 <br />
-<p>Built by me and ChatGPT.</p>
+<p>Built by me, ChatGPT and Gemini.</p>
 <p>You have to determine a subfolder name in certain files before using (default: server1)</p>
 <p>The files are in Hungarian, but you can change it as you like.</p>
 <p>The fileserver works with my <a href="https://github.com/Bence542409/php-gallery">gallery system</a> and my</p>
